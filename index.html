@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- EDIT ME: the title shown in the browser tab and search results -->
+  <title>Victoria | Personal Website</title>
+  <meta name="description" content="Victoria's personal website.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="nav-name" href="#top">Victoria</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO / INTRO ============ -->
+    <section class="hero container">
+      <!-- EDIT ME: to use a photo, add an image file (e.g. photo.jpg) to the repo and
+           replace the <div class="avatar">V</div> below with:
+           <img class="avatar" src="photo.jpg" alt="Photo of Victoria"> -->
+      <div class="avatar" aria-hidden="true">V</div>
+      <h1>Hi, I'm Victoria.</h1>
+      <!-- EDIT ME: a one-line description of yourself -->
+      <p class="tagline">[Your one-line description, e.g. "Student, builder, and lifelong learner."]</p>
+      <a class="button" href="#contact">Get in touch</a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <!-- EDIT ME: write a few sentences about yourself -->
+      <p>[Write a short introduction here. Who are you, what do you do, and what are you interested in?]</p>
+      <p>[Add a second paragraph if you like: your background, what you're learning, or what you're looking for.]</p>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <!-- EDIT ME: each <article class="card"> is one project. Copy one to add more, delete one to remove it. -->
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>[Project name]</h3>
+          <p>[One or two sentences on what it is and what you did.]</p>
+          <a href="#">[Link to project]</a>
+        </article>
+        <article class="card">
+          <h3>[Project name]</h3>
+          <p>[One or two sentences on what it is and what you did.]</p>
+          <a href="#">[Link to project]</a>
+        </article>
+        <article class="card">
+          <h3>[Project name]</h3>
+          <p>[One or two sentences on what it is and what you did.]</p>
+          <a href="#">[Link to project]</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <!-- EDIT ME: put in your real links, or delete any line you don't want -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p>[A friendly line, e.g. "I'd love to hear from you."]</p>
+      <ul class="contact-list">
+        <li><a href="mailto:you@example.com">Email</a></li>
+        <li><a href="https://github.com/yuqinvictoriama">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year">2026</span> Victoria</p>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
