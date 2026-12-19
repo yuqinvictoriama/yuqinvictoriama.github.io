@@ -85,3 +85,14 @@ body { background: transparent; }
   border: 1px solid #ddd;
   background: #fff;
 }
+
+/* Home page: center everything vertically in the window */
+.home {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 2.5rem;
+}
+.home .intro { margin-bottom: 0; }
