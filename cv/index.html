@@ -14,21 +14,10 @@
     <a class="back" href="../">&larr; Back to home</a>
     <h2>CV</h2>
 
-    <!-- EDIT ME: upload your CV into this "cv" folder and name it exactly cv.pdf.
-         It will show up here automatically. Until then, the page says "coming soon". -->
-    <div id="cv-area">
-      <p>Coming soon.</p>
-    </div>
+    <!-- EDIT ME: to update your CV, replace the file files/documents/cv.pdf
+         (keep the same name and folder). -->
+    <p><a href="../files/documents/cv.pdf">Download PDF</a></p>
+    <iframe class="cv-frame" src="../files/documents/cv.pdf" title="Victoria Ma CV"></iframe>
   </main>
-
-  <script>
-    // Shows cv.pdf on this page once it has been uploaded to the cv folder.
-    fetch("cv.pdf", { method: "HEAD" }).then(function (res) {
-      if (!res.ok) return;
-      document.getElementById("cv-area").innerHTML =
-        '<p><a href="cv.pdf">Download PDF</a></p>' +
-        '<iframe class="cv-frame" src="cv.pdf" title="Victoria Ma CV"></iframe>';
-    }).catch(function () {});
-  </script>
 </body>
 </html>
