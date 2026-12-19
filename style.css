@@ -1,151 +1,90 @@
-/* EDIT ME: change these colors to restyle the whole site */
+/* EDIT ME: change these to restyle the whole site */
 :root {
-  --bg: #fbfaf8;
-  --text: #22252a;
-  --muted: #5f6670;
-  --accent: #3b6e8f;
-  --card: #ffffff;
-  --border: #e6e3de;
-  --max-width: 760px;
+  --text: #111;
+  --link: #1772d0;
+  --highlight: #c0392b;
+  --max-width: 900px;
 }
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
-
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  line-height: 1.65;
+  background: #fff;
   color: var(--text);
-  background: var(--bg);
+  font-family: "Lato", Verdana, Helvetica, sans-serif;
+  font-size: 17px;
+  line-height: 1.45;
 }
 
-.container {
+.page {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 1.25rem;
+  padding: 2.5rem 1.25rem 4rem;
 }
 
-a { color: var(--accent); }
-a:hover { text-decoration: none; }
-
-/* Header and navigation */
-.site-header {
-  position: sticky;
-  top: 0;
-  background: rgba(251, 250, 248, 0.92);
-  backdrop-filter: blur(6px);
-  border-bottom: 1px solid var(--border);
-  z-index: 10;
-}
-.nav {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 3.5rem;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-.nav-name {
-  font-weight: 700;
-  color: var(--text);
-  text-decoration: none;
-}
-.nav-links {
-  display: flex;
-  gap: 1.25rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.nav-links a {
-  color: var(--muted);
-  text-decoration: none;
-}
-.nav-links a:hover { color: var(--accent); }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
 
 /* Intro */
-.hero {
-  text-align: center;
-  padding-top: 4.5rem;
-  padding-bottom: 3.5rem;
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  margin-bottom: 3.5rem;
 }
-.avatar {
-  width: 112px;
-  height: 112px;
+.intro-text { flex: 1 1 63%; }
+.intro h1 {
+  font-size: 2.6rem;
+  font-weight: 400;
+  text-align: center;
+  margin: 0 0 1.25rem;
+}
+.intro p { margin: 0 0 1.25rem; }
+.links { text-align: center; }
+.photo {
+  flex: 0 0 37%;
+  width: 37%;
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
-  margin: 0 auto 1.25rem;
-  display: grid;
-  place-items: center;
-  background: var(--accent);
-  color: #fff;
-  font-size: 2.75rem;
-  font-weight: 700;
   object-fit: cover;
 }
-.hero h1 {
-  font-size: clamp(2rem, 6vw, 2.75rem);
-  line-height: 1.2;
-  margin: 0 0 0.5rem;
-}
-.tagline {
-  color: var(--muted);
-  font-size: 1.15rem;
-  margin: 0 0 1.75rem;
-}
-.button {
-  display: inline-block;
-  padding: 0.65rem 1.4rem;
-  border-radius: 999px;
-  background: var(--accent);
-  color: #fff;
-  text-decoration: none;
-  font-weight: 600;
-}
-.button:hover { opacity: 0.9; }
 
 /* Sections */
-.section {
-  padding-top: 2.5rem;
-  padding-bottom: 2.5rem;
-  border-top: 1px solid var(--border);
-  scroll-margin-top: 3.5rem;
-}
-.section h2 {
-  font-size: 1.5rem;
-  margin: 0 0 1rem;
+h2 {
+  font-size: 1.75rem;
+  font-weight: 400;
+  margin: 0 0 2.5rem;
 }
 
-/* Project cards */
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-  gap: 1rem;
-}
-.card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 1.25rem;
-}
-.card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
-.card p { margin: 0 0 0.75rem; color: var(--muted); }
-
-/* Contact */
-.contact-list {
-  list-style: none;
-  padding: 0;
+/* Research entries: picture on the left, words on the right */
+.item {
   display: flex;
-  flex-wrap: wrap;
-  gap: 1.25rem;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3.5rem;
 }
+.thumb {
+  flex: 0 0 25%;
+  width: 25%;
+  height: auto;
+}
+.item-text { flex: 1; }
+.item h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+}
+.item p { margin: 0; }
+.venue em { font-style: italic; }
+.highlight { color: var(--highlight); font-style: italic; }
+.summary { margin-top: 0.75rem !important; }
 
-/* Footer */
-.site-footer {
-  padding-top: 2rem;
-  padding-bottom: 3rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-  text-align: center;
+/* Phones: stack everything in one column */
+@media (max-width: 640px) {
+  .intro { flex-direction: column-reverse; gap: 1.5rem; }
+  .photo { width: 60%; flex-basis: auto; }
+  .intro h1 { font-size: 2.1rem; }
+  .item { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .thumb { width: 100%; max-width: 320px; flex-basis: auto; }
 }
