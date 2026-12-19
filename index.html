@@ -31,7 +31,7 @@
 
         <!-- EDIT ME: your links. Delete any you don't want (and the "|" next to it). -->
         <p class="links">
-          <a href="mailto:yvm@stanford.edu">Email</a> |
+          <a href="#" id="email-link" data-a="ude.drofnats" data-b="mvy">Email</a> |
           <a href="https://github.com/yuqinvictoriama">GitHub</a> |
           <a href="https://www.linkedin.com/in/yqvictoriama/">LinkedIn</a>
         </p>
@@ -42,5 +42,16 @@
     </header>
 
   </main>
+
+  <!-- Builds the email address only when someone clicks "Email",
+       so spam bots reading the page can't find it.
+       EDIT ME: data-b is your email name and data-a is the part after @, both written backwards. -->
+  <script>
+    document.getElementById("email-link").addEventListener("click", function (e) {
+      e.preventDefault();
+      var rev = function (t) { return t.split("").reverse().join(""); };
+      window.location.href = "mail" + "to:" + rev(this.dataset.b) + "@" + rev(this.dataset.a);
+    });
+  </script>
 </body>
 </html>
