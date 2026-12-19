@@ -2,7 +2,6 @@
 :root {
   --text: #111;
   --link: #1772d0;
-  --highlight: #c0392b;
   --max-width: 900px;
 }
 
@@ -57,36 +56,11 @@ h2 {
   margin: 0 0 2.5rem;
 }
 
-/* Research entries: picture on the left, words on the right */
-.item {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  margin-bottom: 3.5rem;
-}
-.thumb {
-  flex: 0 0 25%;
-  width: 25%;
-  height: auto;
-}
-.item-text { flex: 1; }
-.item h3 {
-  font-size: 1rem;
-  font-weight: 700;
-  margin: 0;
-}
-.item p { margin: 0; }
-.venue em { font-style: italic; }
-.highlight { color: var(--highlight); font-style: italic; }
-.summary { margin-top: 0.75rem !important; }
-
 /* Phones: stack everything in one column */
 @media (max-width: 640px) {
   .intro { flex-direction: column-reverse; gap: 1.5rem; }
   .photo { width: 60%; flex-basis: auto; }
   .intro h1 { font-size: 2.1rem; }
-  .item { flex-direction: column; align-items: flex-start; gap: 1rem; }
-  .thumb { width: 100%; max-width: 320px; flex-basis: auto; }
 }
 
 /* Background photo, faded so the text stays easy to read.
