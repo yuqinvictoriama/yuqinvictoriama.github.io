@@ -88,3 +88,26 @@ h2 {
   .item { flex-direction: column; align-items: flex-start; gap: 1rem; }
   .thumb { width: 100%; max-width: 320px; flex-basis: auto; }
 }
+
+/* Background photo, faded so the text stays easy to read.
+   EDIT ME: to change the photo, replace images/background.jpg.
+   To make it more or less faded, change 0.82 below (1 = pure white, 0 = full photo). */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)),
+    url("images/background.jpg") center / cover no-repeat;
+}
+body { background: transparent; }
+
+/* CV page */
+.back { display: inline-block; margin-bottom: 1.5rem; }
+.cv-frame {
+  width: 100%;
+  height: 85vh;
+  border: 1px solid #ddd;
+  background: #fff;
+}
