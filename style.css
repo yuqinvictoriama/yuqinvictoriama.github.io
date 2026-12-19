@@ -42,6 +42,7 @@ a:hover { text-decoration: underline; }
   margin: 0 0 1.25rem;
 }
 .intro p { margin: 0 0 1.25rem; }
+.bio { text-align: justify; }
 .links { text-align: center; }
 .photo {
   flex: 0 0 37%;
